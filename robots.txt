@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://radiantbeautyclinic.vercel.app/sitemap.xml
